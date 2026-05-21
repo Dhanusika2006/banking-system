@@ -1,0 +1,57 @@
+========= BANKING SYSTEM =========
+1. Create Account
+2. Login
+3. Exit
+
+Enter Choice: 1
+
+----- CREATE ACCOUNT -----
+Enter Account Number: 994365170110
+Enter Name: maari
+Create 4-digit PIN: 1243
+Enter Initial Deposit: 1000
+ Account Created Successfully!
+
+========= BANKING SYSTEM =========
+1. Create Account
+2. Login
+3. Exit
+
+Enter Choice: 2
+
+----- LOGIN -----
+Enter Account Number: 994365170110
+Enter PIN: 1243
+
+ Welcome maari
+
+===== BANK MENU =====
+1. Deposit
+2. Withdraw
+3. Check Balance
+4. Account Details
+5. Logout
+
+Enter Choice: 4
+
+----- ACCOUNT DETAILS -----
+Account Number : 994365170110
+Name           : maari
+Balance        : 1000.0
+
+===== BANK MENU =====
+1. Deposit
+2. Withdraw
+3. Check Balance
+4. Account Details
+5. Logout
+  
+  Enter Choice: 5
+ Logged Out
+
+========= BANKING SYSTEM =========
+1. Create Account
+2. Login
+3. Exit
+
+Enter Choice: 
